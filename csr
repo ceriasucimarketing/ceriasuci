@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceria Suci Resources - Sabun Muslim Halal & Suci</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, #F4F9FF 0%, #A7C7E7 100%);
+            color: #2B4C7E;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #A7C7E7 0%, #F4F9FF 50%, #A7C7E7 100%);
+            padding: 60px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120'%3E%3Cpath d='M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z' fill='%23ffffff' fill-opacity='0.1'/%3E%3C/svg%3E") no-repeat center;
+            background-size: cover;
+        }
+
+        .logo {
+            width: 120px;
+            height: 120px;
+            background: #ffffff;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 32px rgba(43, 76, 126, 0.15);
+            font-size: 24px;
+            font-weight: 700;
+            color: #2B4C7E;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #2B4C7E;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #2B4C7E;
+            font-weight: 500;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 25px;
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(43, 76, 126, 0.2);
+        }
+
+        .btn-shopee {
+            background: linear-gradient(135deg, #FF6B35 0%, #F7931E 100%);
+            color: white;
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(43, 76, 126, 0.3);
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 60px 0;
+            background: #F4F9FF;
+            margin: 20px 0;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(43, 76, 126, 0.1);
+        }
+
+        .section h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #2B4C7E;
+            font-weight: 700;
+        }
+
+        /* Products Section */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(43, 76, 126, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #A7C7E7 0%, #2B4C7E 100%);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+
+        .product-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #2B4C7E;
+        }
+
+        /* About Section */
+        .about-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            position: relative;
+        }
+
+        .decorative-icons {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .decorative-icon {
+            font-size: 2rem;
+            opacity: 0.6;
+        }
+
+        /* Agent Section */
+        .agent-section {
+            background: linear-gradient(135deg, #2B4C7E 0%, #A7C7E7 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .agent-section h2 {
+            color: white;
+        }
+
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .testimonial-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(43, 76, 126, 0.1);
+        }
+
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #A7C7E7 0%, #2B4C7E 100%);
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+        }
+
+        /* Contact Section */
+        .contact-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .contact-info {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(43, 76, 126, 0.1);
+        }
+
+        .contact-info h3 {
+            color: #2B4C7E;
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+
+        .map-placeholder {
+            background: linear-gradient(135deg, #A7C7E7 0%, #F4F9FF 100%);
+            border-radius: 20px;
+            padding: 60px 30px;
+            text-align: center;
+            color: #2B4C7E;
+            font-size: 3rem;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #A7C7E7 0%, #2B4C7E 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: transform 0.3s ease;
+        }
+
+        .social-icon:hover {
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        .footer {
+            background: #2B4C7E;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 40px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .tagline {
+                font-size: 1rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+            }
+
+            .section {
+                margin: 10px 0;
+                padding: 40px 0;
+            }
+
+            .section h2 {
+                font-size: 1.5rem;
+            }
+
+            .products-grid,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .decorative-icons {
+                gap: 20px;
+            }
+
+            .decorative-icon {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="logo">CS</div>
+            <h1>Ceria Suci Resources</h1>
+            <p class="tagline">Sabun Muslim Halal & Suci — Bersih, Segar, Barakah</p>
+            <div class="hero-buttons">
+                <a href="https://shopee.com.my/ceria_suci_os" target="_blank" rel="noopener noreferrer" class="btn btn-shopee">
+                    🛒 Shopee
+                </a>
+                <a href="https://wa.me/60169157535" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                    💬 WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Products Section -->
+        <section class="section">
+            <h2>Produk Kami</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon">🧼</div>
+                    <h3>Sabun Cuci Pinggan Halal</h3>
+                    <p>Formula halal dan suci untuk mencuci pinggan mangkuk dengan bersih dan segar. Selamat untuk keluarga Muslim.</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🧽</div>
+                    <h3>Sabun Pencuci Pakaian</h3>
+                    <p>Detergen halal yang membersihkan pakaian dengan sempurna sambil menjaga kelembutan fabrik.</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">✨</div>
+                    <h3>Pembersih Serbaguna</h3>
+                    <p>Pembersih halal untuk semua permukaan rumah. Memberi kebersihan yang suci dan barakah.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section">
+            <h2>Tentang Kami</h2>
+            <div class="about-content">
+                <p>Ceria Suci Resources (202303304494) menghasilkan sabun dan bahan pencuci halal & suci khas untuk isi rumah Muslim. Kami percaya kebersihan yang suci membawa keberkatan dalam kehidupan.</p>
+                <div class="decorative-icons">
+                    <span class="decorative-icon">🍃</span>
+                    <span class="decorative-icon">✨</span>
+                    <span class="decorative-icon">💧</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Agent Section -->
+        <section class="section agent-section">
+            <h2>Sertai Agen / Dropship</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 30px;">Ingin jadi sebahagian daripada keluarga Ceria Suci? Sertai sebagai ejen atau dropship kami hari ini!</p>
+            <a href="https://wa.me/60169157535" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                💬 Hubungi Kami di WhatsApp
+            </a>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section">
+            <h2>Testimoni Pelanggan</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">👩</div>
+                    <h4>Siti Aminah</h4>
+                    <p>"Sabun Ceria Suci sangat berkesan! Pinggan bersih dan wangi. Saya suka kerana halal dan suci."</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">👨</div>
+                    <h4>Ahmad Rahman</h4>
+                    <p>"Detergen pakaian terbaik! Pakaian bersih dan lembut. Harga berpatutan untuk kualiti premium."</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">👩</div>
+                    <h4>Fatimah Ali</h4>
+                    <p>"Pembersih serbaguna sangat bagus untuk rumah. Selamat untuk anak-anak dan memberikan keberkatan."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section">
+            <h2>Hubungi Kami</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>📍 Alamat Kami</h3>
+                    <p>Ceria Suci Resources (202303304494)<br>
+                    No.20, Jalan Sri Haneco 1/4,<br>
+                    Kawasan Perindustrian Sri Haneco,<br>
+                    43500, Malaysia.</p>
+                    
+                    <h3 style="margin-top: 30px;">📱 Ikuti Kami</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📷</a>
+                    </div>
+                </div>
+                <div class="map-placeholder">
+                    📍<br>
+                    <div style="font-size: 1rem; margin-top: 10px;">Lokasi Kami</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Ceria Suci Resources. All rights reserved.</p>
+        </div>
+    </footer>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98f5e6d81734473c',t:'MTc2MDYwMDM2MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
